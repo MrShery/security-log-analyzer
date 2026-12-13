@@ -1,145 +1,143 @@
-\<!-- ========================================================= -->
-
-\<!--              SECURITY LOG ANALYZER README                -->
-
-\<!-- ========================================================= -->
+\<!-- ================= SECURITY LOG ANALYZER ================= -->
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=260&text=SECURITY%20LOG%20ANALYZER&fontSize=48&fontColor=00FFC6&animation=fadeIn&stroke=00FFC6&strokeWidth=1&color=0:090D18,50:101B2D,100:090D18&desc=WINDOWS%20SECURITY%20MONITORING%20%7C%20THREAT%20DETECTION&descSize=14&descAlignY=70&descColor=A8B8C8](https://capsule-render.vercel.app/api?type=venom\&height=260\&text=SECURITY%20LOG%20ANALYZER\&fontSize=48\&fontColor=00FFC6\&animation=fadeIn\&stroke=00FFC6\&strokeWidth=1\&color=0:090D18,50:101B2D,100:090D18\&desc=WINDOWS%20SECURITY%20MONITORING%20%7C%20THREAT%20DETECTION\&descSize=14\&descAlignY=70\&descColor=A8B8C8)" width="100%" alt="Security Log Analyzer"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=280&text=SECURITY%20LOG%20ANALYZER&fontSize=46&fontColor=00FFC6&animation=fadeIn&stroke=00FFC6&strokeWidth=1&color=0:070B14,50:101B2D,100:070B14&desc=WINDOWS%20SECURITY%20MONITORING%20%7C%20THREAT%20ANALYSIS&descSize=15&descColor=B7C7D8&descAlignY=72](https://capsule-render.vercel.app/api?type=venom\&height=280\&text=SECURITY%20LOG%20ANALYZER\&fontSize=46\&fontColor=00FFC6\&animation=fadeIn\&stroke=00FFC6\&strokeWidth=1\&color=0:070B14,50:101B2D,100:070B14\&desc=WINDOWS%20SECURITY%20MONITORING%20%7C%20THREAT%20ANALYSIS\&descSize=15\&descColor=B7C7D8\&descAlignY=72)" alt="Security Log Analyzer Animated Banner"/>
 
 \<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=00FFC6&center=true&vCenter=true&width=700&lines=MONITOR+WINDOWS+SECURITY+EVENTS;ANALYZE+AUTHENTICATION+ACTIVITIES;IDENTIFY+SUSPICIOUS+BEHAVIOUR;VISUALIZE+SYSTEM+SECURITY+EVENTS](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=2500\&pause=900\&color=00FFC6\&center=true\&vCenter=true\&width=700\&lines=MONITOR+WINDOWS+SECURITY+EVENTS;ANALYZE+AUTHENTICATION+ACTIVITIES;IDENTIFY+SUSPICIOUS+BEHAVIOUR;VISUALIZE+SYSTEM+SECURITY+EVENTS)" alt="Animated typing introduction"/>
-
-\<br/>
-
-\<a href="[https://github.com/MrShery/security-log-analyzer](https://github.com/MrShery/security-log-analyzer)"> \<img src="[https://img.shields.io/badge/PROJECT-SECURITY%20LOG%20ANALYZER-00FFC6?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/PROJECT-SECURITY%20LOG%20ANALYZER-00FFC6?style=for-the-badge\&labelColor=101827)" /> \</a> \<img src="[https://img.shields.io/badge/RELEASE-v1.0.0-7C5CFF?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/RELEASE-v1.0.0-7C5CFF?style=for-the-badge\&labelColor=101827)"/> \<img src="[https://img.shields.io/badge/PLATFORM-WINDOWS-00B8D9?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/PLATFORM-WINDOWS-00B8D9?style=for-the-badge\&labelColor=101827)"/> \<img src="[https://img.shields.io/badge/STATUS-STABLE-00C896?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/STATUS-STABLE-00C896?style=for-the-badge\&labelColor=101827)"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=00FFC6&center=true&vCenter=true&width=750&lines=MONITOR+WINDOWS+SECURITY+EVENTS;ANALYZE+AUTHENTICATION+ACTIVITIES;INSPECT+PRIVILEGED+OPERATIONS;UNDERSTAND+SUSPICIOUS+SYSTEM+ACTIVITY](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=2500\&pause=800\&color=00FFC6\&center=true\&vCenter=true\&width=750\&lines=MONITOR+WINDOWS+SECURITY+EVENTS;ANALYZE+AUTHENTICATION+ACTIVITIES;INSPECT+PRIVILEGED+OPERATIONS;UNDERSTAND+SUSPICIOUS+SYSTEM+ACTIVITY)" alt="Animated typing text"/>
 
 \<br/>\<br/>
 
-**An advanced desktop-based Windows security event analysis tool built with MASM Assembly Language and Electron.js.**
+\<img src="[https://img.shields.io/badge/VERSION-1.0.0-00FFC6?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/VERSION-1.0.0-00FFC6?style=for-the-badge\&labelColor=101827)"/>
+\<img src="[https://img.shields.io/badge/PLATFORM-WINDOWS-7B61FF?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/PLATFORM-WINDOWS-7B61FF?style=for-the-badge\&labelColor=101827)"/>
+\<img src="[https://img.shields.io/badge/ASSEMBLY-MASM-FFB000?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/ASSEMBLY-MASM-FFB000?style=for-the-badge\&labelColor=101827)"/>
+\<img src="[https://img.shields.io/badge/INTERFACE-ELECTRON-00B8D9?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/INTERFACE-ELECTRON-00B8D9?style=for-the-badge\&labelColor=101827)"/>
 
-*Turning raw Windows security logs into understandable security insights.*
+\<br/>\<br/>
+
+**A Windows desktop application for security event collection, analysis, and monitoring.**
+
+*Transforming raw Windows security events into meaningful security insights.*
 
 \<br/>
 
-[**Explore Features**](#-core-capabilities) · [**Installation**](#-installation) · [**Architecture**](#-system-architecture) · [**Releases**](https://github.com/MrShery/security-log-analyzer/releases)
+\<a href="[https://github.com/MrShery/security-log-analyzer](https://github.com/MrShery/security-log-analyzer)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20REPOSITORY-00FFC6?style=for-the-badge&logo=github&logoColor=101827](https://img.shields.io/badge/EXPLORE%20REPOSITORY-00FFC6?style=for-the-badge\&logo=github\&logoColor=101827)"/>
+\</a>
+\<a href="[https://github.com/MrShery/security-log-analyzer/releases](https://github.com/MrShery/security-log-analyzer/releases)">
+\<img src="[https://img.shields.io/badge/DOWNLOAD%20RELEASE-7B61FF?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/DOWNLOAD%20RELEASE-7B61FF?style=for-the-badge\&logo=windows\&logoColor=white)"/>
+\</a>
 
 \</div>
 
 ---
 
-## ◈ SYSTEM OVERVIEW
+## `01 / PROJECT OVERVIEW`
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                  SECURITY LOG ANALYZER                       │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│   WINDOWS SECURITY EVENT LOG                                 │
-│              │                                               │
-│              ▼                                               │
-│   ┌──────────────────────────────┐                           │
-│   │     EVENT COLLECTION         │                           │
-│   │     Windows Event API        │                           │
-│   └──────────────┬───────────────┘                           │
-│                  │                                           │
-│                  ▼                                           │
-│   ┌──────────────────────────────┐                           │
-│   │     MASM ASSEMBLY ENGINE     │                           │
-│   │     Event Processing         │                           │
-│   │     String Handling          │                           │
-│   │     File I/O & Counters      │                           │
-│   └──────────────┬───────────────┘                           │
-│                  │                                           │
-│                  ▼                                           │
-│   ┌──────────────────────────────┐                           │
-│   │      ELECTRON APPLICATION    │                           │
-│   │      Data Presentation       │                           │
-│   │      Event Statistics        │                           │
-│   │      Interactive Dashboard   │                           │
-│   └──────────────┬───────────────┘                           │
-│                  │                                           │
-│                  ▼                                           │
-│   ┌──────────────────────────────┐                           │
-│   │       SECURITY INSIGHTS      │                           │
-│   │       Event Details          │                           │
-│   │       Activity Summaries     │                           │
-│   └──────────────────────────────┘                           │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+Security Log Analyzer is a Windows-based desktop application developed using **MASM Assembly Language and Electron.js**.
 
-## ◈ ABOUT THE PROJECT
+It is designed to collect and analyze Windows Security Event Logs and present important system activities through a graphical interface.
 
-**Security Log Analyzer** is a Windows desktop application developed to collect, process, and analyze Windows Security Event Logs.
+The application focuses on authentication events, privilege assignments, and process creation activities.
 
-The application combines low-level programming with a modern desktop interface to make security event analysis easier and more accessible.
+Its objective is to simplify security log investigation by making important event information easier to access, understand, and inspect.
 
-Its backend uses **MASM Assembly Language**, while **Electron.js** provides the graphical user interface.
+## `02 / CORE CAPABILITIES`
 
-The system focuses on important Windows security activities, including:
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-- Successful and unsuccessful authentication attempts.
-- Special privilege assignments.
-- Process creation activities.
-- Security event statistics and detailed event inspection.
+### \<img src="[https://img.shields.io/badge/01-00FFC6?style=flat-square](https://img.shields.io/badge/01-00FFC6?style=flat-square)"/> System Log Collection
 
-The goal is to provide a centralized interface where users can examine important security activities without manually navigating through large volumes of Windows Event Viewer records.
+Collect Windows Security Event Logs through the Windows Event Logging interface.
 
----
+\</td>
+\<td width="50%" valign="top">
 
-## ◈ CORE CAPABILITIES
+### \<img src="[https://img.shields.io/badge/02-7B61FF?style=flat-square](https://img.shields.io/badge/02-7B61FF?style=flat-square)"/> Log File Analysis
 
-\<div align="center">
+Analyze previously collected security log files.
 
-| \<img src="[https://img.shields.io/badge/01-00FFC6?style=flat-square](https://img.shields.io/badge/01-00FFC6?style=flat-square)"/> | **SYSTEM LOG COLLECTION**                                    |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-|                                                                                                                                    | Collect security events directly from the Windows Event Log. |
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-| \<img src="[https://img.shields.io/badge/02-00FFC6?style=flat-square](https://img.shields.io/badge/02-00FFC6?style=flat-square)"/> | **LOG FILE ANALYSIS**                            |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
-|                                                                                                                                    | Analyze previously collected security log files. |
+### \<img src="[https://img.shields.io/badge/03-00B8D9?style=flat-square](https://img.shields.io/badge/03-00B8D9?style=flat-square)"/> Authentication Monitoring
 
-| \<img src="[https://img.shields.io/badge/03-00FFC6?style=flat-square](https://img.shields.io/badge/03-00FFC6?style=flat-square)"/> | **AUTHENTICATION MONITORING**                   |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
-|                                                                                                                                    | Examine successful and failed login activities. |
+Examine successful and unsuccessful login activities.
 
-| \<img src="[https://img.shields.io/badge/04-00FFC6?style=flat-square](https://img.shields.io/badge/04-00FFC6?style=flat-square)"/> | **PRIVILEGE MONITORING**                                 |
-| ---------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-|                                                                                                                                    | Inspect events related to special privilege assignments. |
+\</td>
+\<td width="50%" valign="top">
 
-| \<img src="[https://img.shields.io/badge/05-00FFC6?style=flat-square](https://img.shields.io/badge/05-00FFC6?style=flat-square)"/> | **PROCESS ACTIVITY MONITORING**  |
-| ---------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
-|                                                                                                                                    | Examine process creation events. |
+### \<img src="[https://img.shields.io/badge/04-FFB000?style=flat-square](https://img.shields.io/badge/04-FFB000?style=flat-square)"/> Privilege Monitoring
 
-| \<img src="[https://img.shields.io/badge/06-00FFC6?style=flat-square](https://img.shields.io/badge/06-00FFC6?style=flat-square)"/> | **EVENT ANALYTICS**                                            |
-| ---------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-|                                                                                                                                    | Present event counts, summaries, and individual event details. |
+Inspect events related to special privilege assignments.
 
-\</div>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-## ◈ WINDOWS SECURITY EVENT INTELLIGENCE
+### \<img src="[https://img.shields.io/badge/05-FF5252?style=flat-square](https://img.shields.io/badge/05-FF5252?style=flat-square)"/> Process Monitoring
+
+Examine process creation events recorded by Windows.
+
+\</td>
+\<td width="50%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/06-00FFC6?style=flat-square](https://img.shields.io/badge/06-00FFC6?style=flat-square)"/> Event Analytics
+
+View event counts, summaries, and individual event details.
+
+\</td>
+\</tr>
+\</table>
+
+## `03 / WINDOWS SECURITY EVENT INTELLIGENCE`
 
 The application focuses on four important Windows Security Event IDs.
 
 \<div align="center">
 
-|                                                                  EVENT ID                                                                  | EVENT CATEGORY              | SECURITY SIGNIFICANCE                         |
-| :----------------------------------------------------------------------------------------------------------------------------------------: | --------------------------- | --------------------------------------------- |
-| \<img src="[https://img.shields.io/badge/4624-00C896?style=for-the-badge](https://img.shields.io/badge/4624-00C896?style=for-the-badge)"/> | Successful Logon            | Records successful authentication.            |
-| \<img src="[https://img.shields.io/badge/4625-FF5252?style=for-the-badge](https://img.shields.io/badge/4625-FF5252?style=for-the-badge)"/> | Failed Logon                | Records unsuccessful authentication attempts. |
-| \<img src="[https://img.shields.io/badge/4672-9B7CFF?style=for-the-badge](https://img.shields.io/badge/4672-9B7CFF?style=for-the-badge)"/> | Special Privileges Assigned | Records assignment of special privileges.     |
-| \<img src="[https://img.shields.io/badge/4688-00B8D9?style=for-the-badge](https://img.shields.io/badge/4688-00B8D9?style=for-the-badge)"/> | Process Creation            | Records creation of new processes.            |
+\<table>
+\<tr>
+\<th>EVENT ID\</th>
+\<th>EVENT CATEGORY\</th>
+\<th>DESCRIPTION\</th>
+\</tr>
+\<tr>
+\<td align="center">\<img src="[https://img.shields.io/badge/4624-SUCCESS-00C896?style=for-the-badge](https://img.shields.io/badge/4624-SUCCESS-00C896?style=for-the-badge)"/>\</td>
+\<td>Successful Logon\</td>
+\<td>Records successful authentication activities.\</td>
+\</tr>
+\<tr>
+\<td align="center">\<img src="[https://img.shields.io/badge/4625-FAILED-FF5252?style=for-the-badge](https://img.shields.io/badge/4625-FAILED-FF5252?style=for-the-badge)"/>\</td>
+\<td>Failed Logon\</td>
+\<td>Records unsuccessful authentication attempts.\</td>
+\</tr>
+\<tr>
+\<td align="center">\<img src="[https://img.shields.io/badge/4672-PRIVILEGE-9B7CFF?style=for-the-badge](https://img.shields.io/badge/4672-PRIVILEGE-9B7CFF?style=for-the-badge)"/>\</td>
+\<td>Special Privileges Assigned\</td>
+\<td>Records assignment of special privileges.\</td>
+\</tr>
+\<tr>
+\<td align="center">\<img src="[https://img.shields.io/badge/4688-PROCESS-00B8D9?style=for-the-badge](https://img.shields.io/badge/4688-PROCESS-00B8D9?style=for-the-badge)"/>\</td>
+\<td>Process Creation\</td>
+\<td>Records creation of new processes.\</td>
+\</tr>
+\</table>
 
 \</div>
 
-> **Security Note:** These events provide useful visibility into system activity. Their presence alone does not establish that a security incident has occurred.
+> **Security Note:** An event is an indication of system activity, not automatic proof of malicious behavior. Further investigation is required to determine whether activity is suspicious.
 
----
+## `04 / SYSTEM ARCHITECTURE`
 
-## ◈ SYSTEM ARCHITECTURE
+The application combines Windows event collection, Assembly-based processing, and an Electron desktop interface.
 
 ```mermaid
 flowchart TD
@@ -152,36 +150,37 @@ flowchart TD
     G --> H["Renderer Interface"]
     H --> I["Security Dashboard"]
     H --> J["Event Statistics"]
-    H --> K["Detailed Event Inspection"]
+    H --> K["Event Details"]
 
-    style A fill:#101827,stroke:#00FFC6,color:#ffffff
-    style B fill:#101827,stroke:#00FFC6,color:#ffffff
-    style C fill:#101827,stroke:#00B8D9,color:#ffffff
-    style D fill:#101827,stroke:#9B7CFF,color:#ffffff
-    style E fill:#101827,stroke:#9B7CFF,color:#ffffff
-    style F fill:#101827,stroke:#00B8D9,color:#ffffff
-    style G fill:#101827,stroke:#00B8D9,color:#ffffff
-    style H fill:#101827,stroke:#00FFC6,color:#ffffff
-    style I fill:#101827,stroke:#00FFC6,color:#ffffff
-    style J fill:#101827,stroke:#00FFC6,color:#ffffff
-    style K fill:#101827,stroke:#00FFC6,color:#ffffff
+    style A fill:#101827,stroke:#00FFC6,color:#fff
+    style B fill:#101827,stroke:#00FFC6,color:#fff
+    style C fill:#101827,stroke:#00B8D9,color:#fff
+    style D fill:#101827,stroke:#9B7CFF,color:#fff
+    style E fill:#101827,stroke:#9B7CFF,color:#fff
+    style F fill:#101827,stroke:#00B8D9,color:#fff
+    style G fill:#101827,stroke:#00B8D9,color:#fff
+    style H fill:#101827,stroke:#00FFC6,color:#fff
+    style I fill:#101827,stroke:#00FFC6,color:#fff
+    style J fill:#101827,stroke:#00FFC6,color:#fff
+    style K fill:#101827,stroke:#00FFC6,color:#fff
 ```
 
-### Processing Workflow
+### Processing Pipeline
 
-1. **Collection:** Security events are obtained from the Windows Event Logging interface or supplied log files.
-2. **Processing:** The Assembly backend processes event information.
-3. **Communication:** The Electron application handles the desktop application workflow.
-4. **Presentation:** The renderer interface displays event information and statistics.
-5. **Inspection:** Users can examine individual events and their details.
+| Stage | Component             | Responsibility                                 |
+| :---: | --------------------- | ---------------------------------------------- |
+|   01  | Windows Event Log     | Provides security event records.               |
+|   02  | Event Logging API     | Provides access to Windows events.             |
+|   03  | MASM Backend          | Performs event processing.                     |
+|   04  | Electron Main Process | Handles desktop application operations.        |
+|   05  | Preload Layer         | Provides the application communication bridge. |
+|   06  | Renderer Interface    | Presents security information to users.        |
 
----
-
-## ◈ TECHNOLOGY ECOSYSTEM
+## `05 / TECHNOLOGY STACK`
 
 \<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=windows,electron,js,html,css&theme=dark](https://skillicons.dev/icons?i=windows,electron,js,html,css\&theme=dark)" alt="Technology icons"/>
+\<img src="[https://skillicons.dev/icons?i=windows,electron,js,html,css&theme=dark](https://skillicons.dev/icons?i=windows,electron,js,html,css\&theme=dark)" alt="Technology Stack"/>
 
 \<br/>\<br/>
 
@@ -194,75 +193,16 @@ flowchart TD
 
 \</div>
 
-| Technology                | Role                                              |
+| Technology                | Purpose                                           |
 | ------------------------- | ------------------------------------------------- |
 | MASM Assembly             | Backend event processing and low-level operations |
 | Windows Event Logging API | Accessing Windows event records                   |
 | Electron.js               | Desktop application framework                     |
 | JavaScript                | Application logic and communication               |
-| HTML5                     | User interface structure                          |
-| CSS3                      | Interface design and visual styling               |
+| HTML5                     | Interface structure                               |
+| CSS3                      | Visual design and styling                         |
 
----
-
-## ◈ INSTALLATION
-
-### Method 01 — Windows Installer
-
-The easiest way to use the application is through the Windows installer.
-
-\<div align="center">
-
-\<a href="[https://github.com/MrShery/security-log-analyzer/releases](https://github.com/MrShery/security-log-analyzer/releases)">
-\<img src="[https://img.shields.io/badge/DOWNLOAD-WINDOWS%20RELEASE-00FFC6?style=for-the-badge&logo=windows&logoColor=101827](https://img.shields.io/badge/DOWNLOAD-WINDOWS%20RELEASE-00FFC6?style=for-the-badge\&logo=windows\&logoColor=101827)"/>
-\</a>
-
-\</div>
-
-1. Open the [Releases Page](https://github.com/MrShery/security-log-analyzer/releases).
-2. Download the Windows setup file for version `1.0.0`.
-3. Run the installer.
-4. Complete the installation process.
-5. Launch Security Log Analyzer.
-
-### Method 02 — Run from Source
-
-**Requirements**
-
-- Windows 10 or Windows 11.
-- Node.js and npm.
-- Git.
-- Required Windows permissions for accessing Security Event Logs.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/MrShery/security-log-analyzer.git
-```
-
-**2. Open the project directory**
-
-```bash
-cd security-log-analyzer
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Start the application**
-
-```bash
-npm start
-```
-
-> Some Windows Security Event Log operations may require elevated permissions or an appropriate security audit policy.
-
----
-
-## ◈ PROJECT STRUCTURE
+## `06 / PROJECT STRUCTURE`
 
 ```text
 Security-Log-Analyzer/
@@ -274,7 +214,6 @@ Security-Log-Analyzer/
 │   └── coal lab project documentation.docx
 │
 ├── index.html
-│
 ├── main.js
 ├── preload.js
 │
@@ -285,77 +224,111 @@ Security-Log-Analyzer/
 │
 ├── package.json
 ├── package-lock.json
-│
 ├── readme.md
 └── .gitignore
 ```
 
----
-
-## ◈ SECURITY & PERMISSIONS
-
-Security Log Analyzer interacts with Windows Security Event Logs. Access to these records may depend on Windows permissions, audit configuration, and system policies.
-
-Recommended practices:
-
-- Run the application with only the permissions required for the selected operation.
-- Use authorized Windows systems.
-- Protect sensitive log information.
-- Avoid sharing logs containing usernames, IP addresses, or other private information.
-- Verify suspicious activities using additional evidence before treating them as confirmed threats.
-
----
-
-## ◈ ROADMAP
-
-The following items represent potential future improvements, not necessarily implemented features.
-
-- [ ] Enhanced real-time monitoring.
-- [ ] Advanced suspicious activity correlation.
-- [ ] Custom security alerts.
-- [ ] Advanced event filtering.
-- [ ] Exportable security reports.
-- [ ] Additional Windows Security Event IDs.
-- [ ] Improved event search and investigation workflows.
-
----
-
-## ◈ RELEASE INFORMATION
+## `07 / INSTALLATION`
 
 \<div align="center">
 
-\<img src="[https://img.shields.io/badge/CURRENT%20VERSION-1.0.0-00FFC6?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/CURRENT%20VERSION-1.0.0-00FFC6?style=for-the-badge\&labelColor=101827)"/>
-
-### Security Log Analyzer — Initial Release
-
-The initial release provides the core desktop application for Windows Security Event Log collection, processing, and analysis.
-
 \<a href="[https://github.com/MrShery/security-log-analyzer/releases](https://github.com/MrShery/security-log-analyzer/releases)">
-\<img src="[https://img.shields.io/badge/VIEW%20ALL%20RELEASES-7B61FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20ALL%20RELEASES-7B61FF?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GET%20WINDOWS%20INSTALLER-00FFC6?style=for-the-badge&logo=windows&logoColor=101827](https://img.shields.io/badge/GET%20WINDOWS%20INSTALLER-00FFC6?style=for-the-badge\&logo=windows\&logoColor=101827)"/>
 \</a>
 
 \</div>
 
----
+### Option A — Windows Installer
 
-## ◈ DEVELOPER
+1. Visit the [GitHub Releases](https://github.com/MrShery/security-log-analyzer/releases) page.
+2. Download `Security Log Analyzer Setup 1.0.0.exe`.
+3. Run the installer.
+4. Follow the installation instructions.
+5. Launch the application.
+
+### Option B — Run from Source
+
+**Requirements**
+
+- Windows 10 or Windows 11
+- Node.js and npm
+- Git
+- Appropriate Windows permissions for Security Event Log access
+
+**Clone the repository**
+
+```bash
+git clone https://github.com/MrShery/security-log-analyzer.git
+```
+
+**Enter the project directory**
+
+```bash
+cd security-log-analyzer
+```
+
+**Install dependencies**
+
+```bash
+npm install
+```
+
+**Launch the application**
+
+```bash
+npm start
+```
+
+> Some Windows Security Event Log operations may require elevated permissions or appropriate audit policy configuration.
+
+## `08 / SECURITY CONSIDERATIONS`
+
+- Use the application only on systems you own or are authorized to inspect.
+- Apply the minimum permissions required for each operation.
+- Protect collected logs because they may contain sensitive information.
+- Avoid sharing logs containing private usernames, IP addresses, or account details.
+- Verify suspicious events using additional evidence before drawing conclusions.
+
+## `09 / DEVELOPMENT ROADMAP`
+
+The following are potential future improvements and are not claims of existing functionality.
+
+- [ ] Enhanced real-time event monitoring.
+- [ ] Advanced suspicious activity correlation.
+- [ ] Custom security alerts and notifications.
+- [ ] Advanced event filtering and searching.
+- [ ] Exportable security reports.
+- [ ] Support for additional Windows Event IDs.
+- [ ] Improved investigation workflows.
+
+## `10 / RELEASE INFORMATION`
 
 \<div align="center">
 
-\<img src="[https://github.com/MrShery.png](https://github.com/MrShery.png)" width="130" style="border-radius:50%;" alt="Developer GitHub avatar"/>
+\<img src="[https://img.shields.io/badge/SECURITY%20LOG%20ANALYZER-v1.0.0-00FFC6?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/SECURITY%20LOG%20ANALYZER-v1.0.0-00FFC6?style=for-the-badge\&labelColor=101827)"/>
+
+### Initial Release
+
+The first release provides the core desktop application for Windows Security Event Log collection, processing, and analysis.
+
+\<a href="[https://github.com/MrShery/security-log-analyzer/releases](https://github.com/MrShery/security-log-analyzer/releases)"> \<img src="[https://img.shields.io/badge/VIEW%20RELEASES-7B61FF?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20RELEASES-7B61FF?style=for-the-badge\&logo=github)"/> \</a>
+
+\</div>
+
+## `11 / DEVELOPER`
+
+\<div align="center">
+
+\<img src="[https://github.com/MrShery.png](https://github.com/MrShery.png)" width="120" alt="Developer GitHub Avatar"/>
 
 ### Shehriyar Shamsi
 
 **Cyber Security Student | Security Tool Developer**
 
-Building practical security tools by combining system-level programming with modern application development.
-
-\<a href="[https://github.com/MrShery](https://github.com/MrShery)">
-\<img src="[https://img.shields.io/badge/GITHUB-MrShery-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-MrShery-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+\<a href="[https://github.com/MrShery](https://github.com/MrShery)"> \<img src="[https://img.shields.io/badge/GITHUB-MrShery-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-MrShery-181717?style=for-the-badge\&logo=github)"/> \</a>
 
 \<a href="[https://github.com/MrShery/security-log-analyzer](https://github.com/MrShery/security-log-analyzer)">
-\<img src="[https://img.shields.io/badge/PROJECT-REPOSITORY-00FFC6?style=for-the-badge&logo=github&logoColor=101827](https://img.shields.io/badge/PROJECT-REPOSITORY-00FFC6?style=for-the-badge\&logo=github\&logoColor=101827)"/>
+\<img src="[https://img.shields.io/badge/PROJECT-REPOSITORY-00FFC6?style=for-the-badge&logo=github](https://img.shields.io/badge/PROJECT-REPOSITORY-00FFC6?style=for-the-badge\&logo=github)"/>
 \</a>
 
 \</div>
@@ -364,11 +337,11 @@ Building practical security tools by combining system-level programming with mod
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00FFC6,50:101827,100:7B61FF&height=150&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:00FFC6,50:101827,100:7B61FF\&height=150\&section=footer\&animation=fadeIn)" width="100%"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00FFC6,50:101827,100:7B61FF&height=160&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:00FFC6,50:101827,100:7B61FF\&height=160\&section=footer\&animation=fadeIn)" alt="Animated footer"/>
 
-### `MONITOR  •  ANALYZE  •  UNDERSTAND  •  SECURE`
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1000&color=00FFC6&center=true&vCenter=true&width=650&lines=MONITOR.+ANALYZE.+UNDERSTAND.+SECURE.;SECURITY+BEGINS+WITH+VISIBILITY](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=2500\&pause=1000\&color=00FFC6\&center=true\&vCenter=true\&width=650\&lines=MONITOR.+ANALYZE.+UNDERSTAND.+SECURE.;SECURITY+BEGINS+WITH+VISIBILITY)." alt="Animated footer text"/>
 
-**Security Log Analyzer v1.0.0**
+**SECURITY LOG ANALYZER · VERSION 1.0.0**
 
 \<sub>Built with Assembly Language, Electron.js, and a passion for Cyber Security.\</sub>
 
