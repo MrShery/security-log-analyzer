@@ -1,375 +1,319 @@
-::: {align="center"}
-`<img src="assets/security-log-analyzer-banner.gif" alt="Security Log Analyzer animated banner" width="100%">`{=html}
+<div align="center">
 
-### Windows Security Log Analysis & Threat Detection
+<img src="assets/security-log-analyzer-banner.gif" alt="Security Log Analyzer animated cybersecurity banner" width="100%">
 
-**A native MASM backend meets a modern Electron desktop application.**
+### Windows Security Log Analysis &amp; Threat Detection
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Release-1.0.0-2563EB?style=for-the-badge" alt="Version 1.0.0">`{=html}
-`<img src="https://img.shields.io/badge/Platform-Windows-0F766E?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">`{=html}
-`<img src="https://img.shields.io/badge/Backend-MASM%20x86-7C3AED?style=for-the-badge" alt="MASM x86">`{=html}
-`<img src="https://img.shields.io/badge/Desktop-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron">`{=html}
-```{=html}
+**Native 32-bit MASM backend. Electron desktop investigation.**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Native+MASM+Assembly+Backend;Windows+Event+Log+Analysis;Electron+Desktop+Application;Security+Event+Investigation" alt="Security Log Analyzer animated typing text">
+
+<br>
+
+<img alt="Version 1.0.0" src="https://img.shields.io/badge/Version-1.0.0-2563EB?style=for-the-badge">
+<img alt="Platform Windows" src="https://img.shields.io/badge/Platform-Windows-0F766E?style=for-the-badge&amp;logo=windows&amp;logoColor=white">
+<img alt="Backend MASM x86" src="https://img.shields.io/badge/Backend-MASM_x86-7C3AED?style=for-the-badge">
+<img alt="Electron" src="https://img.shields.io/badge/Desktop-Electron-47848F?style=for-the-badge&amp;logo=electron&amp;logoColor=white">
+
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-Electron_Runtime-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=000000">
+<img alt="GSAP" src="https://img.shields.io/badge/GSAP-Interface_Motion-88CE02?style=flat-square">
+<img alt="electron-builder" src="https://img.shields.io/badge/Packager-electron--builder-4F46E5?style=flat-square">
+
+</div>
+
+<p align="center">
+  <a href="#project-overview">Overview</a> ·
+  <a href="#core-features">Features</a> ·
+  <a href="#system-architecture">Architecture</a> ·
+  <a href="#installation-and-execution">Installation</a> ·
+  <a href="#current-limitations">Limitations</a>
 </p>
-```
-[Overview](#-overview) · [Features](#-features) ·
-[Architecture](#-system-architecture) · [Installation](#-installation) ·
-[Limitations](#-current-limitations)
-:::
 
-------------------------------------------------------------------------
+<img src="assets/section-divider.gif" alt="" width="100%">
 
-## ◈ Overview
+## Project Overview
 
-**Security Log Analyzer** is a Windows desktop application that collects
-and presents selected Windows Security Event Log records through an
-interactive dashboard.
+**Security Log Analyzer** is a Windows desktop application that performs user-initiated scans of selected records from the local Windows Security Event Log. A compiled 32-bit MASM executable retrieves and formats matching events, while an Electron interface presents summaries, searchable event records, count-based alerts, raw XML, and backend output.
 
-Windows records important activities such as successful logons, failed
-logons, special privilege assignments, and process creation. Reviewing
-these records manually in Event Viewer can be time-consuming. This
-project streamlines that review by combining:
+The application focuses on reviewing security events on the computer where it runs. It does **not** provide continuous monitoring or confirmed threat classification.
 
--   **MASM x86 Assembly backend** --- queries Windows Security Event
-    Logs, renders event XML, and calculates event counts.
--   **Electron desktop frontend** --- launches the backend and presents
-    searchable event data, summaries, alerts, and detailed records.
+| Interface | Responsibility |
+|:---|:---|
+| **Native backend** | Uses the Windows Event Log API to query, retrieve, render, count, and format event data |
+| **Electron main process** | Creates the desktop window and executes `backend/SECURITY.exe` |
+| **Preload bridge** | Exposes one controlled `runAnalysis()` API through context isolation |
+| **Active renderer** | Parses XML, updates dashboard counts, searches records, paginates results, and displays details |
+| **GSAP interface** | Provides dashboard, table, progress, and detail-panel motion inside the desktop app |
 
-The application is designed for local, user-initiated security log
-analysis. It does not claim to provide continuous real-time monitoring.
+> **Security context:** Log data is investigative evidence, not a final determination of malicious intent. Counts and alerts require human review.
 
-## ◈ Features
+## Core Features
 
-  -----------------------------------------------------------------------
-  Capability                          What it does
-  ----------------------------------- -----------------------------------
-  One-click analysis                  Starts a scan of selected Windows
-                                      Security events
+| Capability | Implementation |
+|:---|:---|
+| One-click analysis | Invokes the native executable from the Electron main process |
+| Summary dashboard | Displays recognized event totals and category counts returned by the backend |
+| Event categorization | Separates Event IDs 4624, 4625, 4672, and 4688 |
+| Count-based alerts | Highlights failed logon and special privilege counts when greater than zero |
+| Search | Filters Event ID, record ID, username, computer, IP address, logon type, process name, and timestamp |
+| Pagination | Displays 25 matching event records per page |
+| Event inspection | Shows metadata and complete raw XML for the selected event |
+| Backend output | Presents raw standard output and standard error text |
+| Desktop motion | Uses GSAP and ScrollTrigger for entrance, scroll, and interaction motion |
 
-  Summary dashboard                   Displays total recognized events
-                                      and category counts
+## Windows Security Events Analyzed
 
-  Event categorization                Separates successful logons, failed
-                                      logons, privilege events, and
-                                      process creation
+| Event ID | Classification | Meaning |
+|:---:|:---|:---|
+| `4624` | Successful Logon | A user or system account logged on successfully |
+| `4625` | Failed Logon | An authentication attempt failed |
+| `4672` | Special Privileges Assigned | A logon session received special privileges |
+| `4688` | Process Creation | A new process was created |
 
-  Count-based alerts                  Highlights failed logons and
-                                      special privilege events when their
-                                      counts are above zero
+Each event is represented by its complete XML block in the investigation view. An isolated event may reflect normal administrative activity or a mistaken credential entry.
 
-  Search                              Searches event records by Event ID,
-                                      username, computer, IP address,
-                                      logon type, process name, or date
+## System Architecture
 
-  Pagination                          Displays 25 records per page
+```mermaid
+flowchart LR
+    U["User"] --> R["Electron Renderer"]
+    R --> P["Context-Isolated Preload"]
+    P --> M["Electron Main Process"]
+    M --> E["backend/SECURITY.exe"]
+    E --> A["32-bit MASM Backend"]
+    A --> W["Windows Security Event Log"]
 
-  Event inspection                    Shows record metadata and the
-                                      complete raw XML for a selected
-                                      event
-
-  Backend output                      Displays the raw text returned by
-                                      the MASM executable
-
-  Animated interface                  Uses GSAP for dashboard and
-                                      interface animations
-  -----------------------------------------------------------------------
-
-## ◈ Windows Events Analyzed
-
-  ------------------------------------------------------------------------
-              Event ID             Event               Meaning
-  -------------------------------- ------------------- -------------------
-               `4624`              Successful Logon    A user or system
-                                                       account logged on
-                                                       successfully
-
-               `4625`              Failed Logon        An authentication
-                                                       attempt failed
-
-               `4672`              Special Privileges  A logon session
-                                   Assigned            received special
-                                                       privileges
-
-               `4688`              Process Creation    A new process was
-                                                       created
-  ------------------------------------------------------------------------
-
-These event records provide useful investigation context. An event by
-itself is not proof of malicious activity.
-
-## ◈ System Architecture
-
-The application uses a native backend and a separated Electron renderer.
-
-``` mermaid
-flowchart TD
-    A["User clicks Analyze Logs"] --> B["Electron Renderer"]
-    B --> C["Preload Bridge"]
-    C --> D["Electron Main Process"]
-    D --> E["SECURITY.exe"]
-    E --> F["MASM x86 Backend"]
-    F --> G["Windows Event Log API"]
-    G --> H["Query Event IDs 4624, 4625, 4672, 4688"]
-    H --> I["Retrieve events in batches"]
-    I --> J["Render XML and count events"]
-    J --> K["Convert UTF-16 to UTF-8"]
-    K --> L["Return backend output"]
-    L --> M["Parse XML in renderer"]
-    M --> N["Dashboard, alerts and event table"]
-    N --> O["Search, pagination and event details"]
+    W --> Q["EvtQuery"]
+    Q --> N["EvtNext"]
+    N --> X["EvtRender"]
+    X --> C["Count and Format Events"]
+    C --> O["UTF-16 to UTF-8 Output"]
+    O --> M
+    M --> R
+    R --> D["Dashboard, Search, Pagination and XML Details"]
 ```
 
-### Analysis sequence
+## Technical Workflow
 
-1.  The user starts analysis from the dashboard.
-2.  The renderer calls `window.securityAPI.runAnalysis()` through
-    `preload.js`.
-3.  The Electron main process checks for `backend/SECURITY.exe` and
-    executes it.
-4.  The MASM backend queries the Windows `Security` channel using
-    `EvtQuery`.
-5.  Matching records are retrieved in batches through `EvtNext`.
-6.  `EvtRender` obtains the XML representation of each event.
-7.  The backend extracts event IDs, updates counters, and converts
-    output from UTF-16 to UTF-8.
-8.  Electron returns the output to `renderer-gsap.js`.
-9.  The renderer parses XML blocks and updates the dashboard and
-    investigation views.
+```mermaid
+sequenceDiagram
+    participant User
+    participant Renderer
+    participant Preload
+    participant Main as Electron Main
+    participant Backend as SECURITY.exe
+    participant Windows as Security Log
 
-## ◈ Technology Stack
+    User->>Renderer: Click Analyze Logs
+    Renderer->>Preload: window.securityAPI.runAnalysis()
+    Preload->>Main: invoke run-analysis
+    Main->>Main: Verify executable exists
+    Main->>Backend: Execute with a 120-second timeout
+    Backend->>Windows: Query Security channel
+    Windows-->>Backend: Event handles
+    Backend->>Backend: Retrieve, render, count and format XML
+    Backend-->>Main: UTF-8 output and errors
+    Main-->>Preload: Return structured result
+    Preload-->>Renderer: Return result
+    Renderer->>Renderer: Parse XML and update the dashboard
+```
 
-  -----------------------------------------------------------------------
-  Technology                          Role
-  ----------------------------------- -----------------------------------
-  MASM (32-bit x86)                   Native Assembly backend
+### Analysis Sequence
 
-  Windows Event Log API               Event querying, retrieval,
-                                      rendering, and handle management
+1. The renderer calls `window.securityAPI.runAnalysis()`.
+2. The preload bridge forwards `run-analysis` to the Electron main process.
+3. The main process verifies `backend/SECURITY.exe` and executes it.
+4. The native backend queries the local Windows `Security` channel.
+5. `EvtNext` retrieves matching event handles in batches.
+6. `EvtRender` converts event records into XML.
+7. The backend extracts IDs and category counts, marks XML boundaries, and converts text from UTF-16 to UTF-8.
+8. Electron returns the result to the renderer.
+9. The renderer updates the summary, alert panel, event table, and details view.
 
-  Windows API / `kernel32`            Memory allocation, cleanup, error
-                                      handling, and text conversion
+## Technology Stack
 
-  Electron                            Windows desktop application runtime
+| Technology | Purpose |
+|:---|:---|
+| 32-bit x86 MASM | Native Windows event collection and processing backend |
+| Windows Event Log API | Security log query and event retrieval |
+| Electron 35 | Desktop runtime and main-renderer process integration |
+| Node.js | Main-process execution and backend process management |
+| HTML5 / CSS3 | Application structure and visual presentation |
+| JavaScript | XML parsing, filtering, pagination, and UI state |
+| GSAP / ScrollTrigger | Entrance motion, scroll motion, and interface interactions |
+| electron-builder / NSIS | Windows application packaging and installer creation |
 
-  Node.js                             Main-process execution and
-                                      application integration
+## Windows API Functions
 
-  HTML5                               Dashboard structure
+<details>
+<summary><strong>Backend API reference</strong></summary>
 
-  CSS3                                Interface styling
+| Function | Implemented Role |
+|:---|:---|
+| `EvtQuery` | Opens a query against the Windows `Security` event channel |
+| `EvtNext` | Retrieves matching event handles |
+| `EvtRender` | Renders event information as XML |
+| `EvtClose` | Releases event handles |
+| `HeapAlloc` / `HeapFree` | Allocates and releases backend memory |
+| `GetLastError` | Supplies native Windows API failure context |
+| `WideCharToMultiByte` | Converts rendered UTF-16 output to UTF-8 |
 
-  JavaScript                          Parsing, search, pagination, and UI
-                                      logic
+</details>
 
-  GSAP / ScrollTrigger                Interface animations and visual
-                                      transitions
+> The repository contains the compiled `backend/SECURITY.exe`. The MASM `.asm` source file is not currently present in the workspace, so rebuilding instructions depend on obtaining or restoring the original source.
 
-  electron-builder                    Windows NSIS installer packaging
-  -----------------------------------------------------------------------
+## Project Directory Structure
 
-### Windows API functions
-
-  Function                   Purpose
-  -------------------------- -----------------------------------------
-  `EvtQuery`                 Queries event records
-  `EvtNext`                  Retrieves matching records
-  `EvtRender`                Renders event XML
-  `EvtClose`                 Closes event handles
-  `HeapAlloc` / `HeapFree`   Allocates and releases memory
-  `GetLastError`             Retrieves Windows API error information
-  `WideCharToMultiByte`      Converts UTF-16 text to UTF-8
-
-## ◈ Project Structure
-
-``` text
+```text
 Security-Log-Analyzer/
-│
+├── assets/
+│   ├── security-log-analyzer-banner.gif
+│   └── section-divider.gif
 ├── backend/
 │   └── SECURITY.exe
-│
-├── security.asm
+├── index.html
 ├── main.js
 ├── preload.js
-├── index.html
-│
 ├── renderer-gsap.js
 ├── gsap-theme.css
-│
 ├── renderer.js
 ├── styles.css
-│
 ├── package.json
 ├── package-lock.json
+├── fake login command.txt
 └── README.md
 ```
 
-  -----------------------------------------------------------------------
-  File                                Responsibility
-  ----------------------------------- -----------------------------------
-  `security.asm`                      MASM source for querying and
-                                      processing Windows events
+| File | Responsibility |
+|:---|:---|
+| `backend/SECURITY.exe` | Compiled native MASM backend |
+| `main.js` | Creates the BrowserWindow and executes the backend |
+| `preload.js` | Exposes the controlled `runAnalysis()` bridge |
+| `index.html` | Desktop dashboard structure and CSP declaration |
+| `renderer-gsap.js` | Active GSAP renderer, XML parsing, search, pagination, and details |
+| `gsap-theme.css` | Active application styling |
+| `renderer.js` / `styles.css` | Alternative non-GSAP frontend implementation |
+| `package.json` | Dependencies, scripts, Electron, and NSIS packaging configuration |
 
-  `backend/SECURITY.exe`              Compiled Assembly backend
+## Security and Error Handling
 
-  `main.js`                           Creates the Electron window and
-                                      runs the backend
+- **Process isolation:** Electron enables `contextIsolation` and disables `nodeIntegration`.
+- **Controlled bridge:** The renderer receives only the exposed `runAnalysis()` function.
+- **Content Security Policy:** The application HTML declares a restrictive self-only CSP.
+- **Executable validation:** The main process checks for `backend/SECURITY.exe` before execution.
+- **Execution limits:** Backend execution has a two-minute timeout and 100 MB output buffer.
+- **Native cleanup:** The backend closes event handles and releases heap allocations.
+- **API diagnostics:** Native failures report context through `GetLastError`.
+- **Error propagation:** Missing executables and backend failures are returned to the interface.
 
-  `preload.js`                        Exposes the controlled
-                                      `runAnalysis()` bridge
+## Installation Requirements
 
-  `index.html`                        Dashboard markup
+| Requirement | Notes |
+|:---|:---|
+| Windows 10 or 11 | The backend uses Windows Event Log APIs |
+| Node.js and npm | Required to install dependencies and run Electron |
+| Administrator privileges | May be required to access the local Security event channel |
+| `backend/SECURITY.exe` | Must remain in the backend directory for execution |
 
-  `renderer-gsap.js`                  Active renderer logic, XML parsing,
-                                      search, pagination, and GSAP
-                                      animations
+<details>
+<summary><strong>What is required to rebuild the native backend?</strong></summary>
 
-  `gsap-theme.css`                    Active dashboard stylesheet
+The workspace includes a compiled executable but no visible MASM source file. Rebuilding requires the original `.asm` source, Microsoft Visual Studio Build Tools with MASM support, and the Windows SDK. Without the source, only the supplied executable can be used by the Electron application.
 
-  `renderer.js` / `styles.css`        Alternative non-GSAP frontend files
+</details>
 
-  `package.json`                      Project metadata, scripts,
-                                      dependencies, and packaging
-                                      configuration
-  -----------------------------------------------------------------------
+## Installation and Execution
 
-## ◈ Security & Resource Handling
+### 1. Install dependencies
 
-The implementation includes several safeguards:
-
--   **Memory cleanup:** Backend allocations are released with
-    `HeapFree`.
--   **Event handle cleanup:** Windows event handles are closed with
-    `EvtClose`.
--   **API error handling:** Windows API failures are reported using
-    error information from `GetLastError`.
--   **Electron isolation:** `contextIsolation` is enabled and
-    `nodeIntegration` is disabled.
--   **Controlled bridge:** The renderer accesses backend execution
-    through the preload API.
--   **Content Security Policy:** The application defines a CSP in
-    `index.html`.
--   **Execution checks:** The main process checks whether the backend
-    executable exists before launching it.
--   **Execution limits:** Backend execution has a two-minute timeout and
-    a 100 MB output buffer.
-
-## ◈ Installation
-
-### Requirements
-
--   Windows 10 or Windows 11.
--   Node.js and npm.
--   Administrator privileges to access the Windows Security Event Log.
--   The compiled `backend/SECURITY.exe` file.
-
-To rebuild the Assembly backend from source, Microsoft Visual Studio
-Build Tools with MASM and the Windows SDK are required.
-
-### 1. Clone the repository
-
-``` bash
-git clone https://github.com/MrShery/security-log-analyzer.git
-cd security-log-analyzer
-```
-
-### 2. Install dependencies
-
-``` bash
+```powershell
 npm install
 ```
 
-### 3. Verify the backend
+### 2. Verify the backend
 
-Make sure this file exists:
-
-``` text
+```text
 backend/SECURITY.exe
 ```
 
-### 4. Run the application
+Launch the application from an elevated PowerShell session when required:
 
-Open a terminal with the required permissions in the project directory:
-
-``` bash
+```powershell
 npm start
 ```
 
-### 5. Build the Windows installer
+### 3. Run the analysis
 
-``` bash
+1. Open **Security Dashboard**.
+2. Select **Analyze Logs**.
+3. Review category counts and alert indicators.
+4. Search or filter the event table.
+5. Select a record to inspect metadata and raw XML.
+
+### 4. Build the Windows installer
+
+```powershell
 npm run dist
 ```
 
-The project uses `electron-builder` with the NSIS target for Windows
-installer packaging.
+This runs `electron-builder --win nsis` and creates an NSIS Windows installer target.
 
-## ◈ Threat Alert Logic
+## Threat Alert Logic
 
-The current dashboard uses simple count-based conditions:
+The current implementation uses only count thresholds:
 
-  -----------------------------------------------------------------------
-  Condition                           Dashboard result
-  ----------------------------------- -----------------------------------
-  Failed logins \> 0                  Displays the failed-login event
-                                      count
+| Condition | Dashboard Behavior |
+|:---|:---|
+| Failed logins greater than zero | Shows the failed-login event count and an alert |
+| Special privilege events greater than zero | Shows the privilege-event count and a review alert |
+| Both counts equal zero | Reports that no count-based alerts were detected |
 
-  Special privilege events \> 0       Displays the privilege-event count
-                                      and a review suggestion
+> **Interpretation:** A failed login may be accidental, and special privileges may belong to normal administrative or Windows activity. These indicators are investigation starting points, not confirmed attack findings.
 
-  Both counts are 0                   Displays that no count-based alerts
-                                      were detected
-  -----------------------------------------------------------------------
+## Current Limitations
 
-> **Interpretation note:** A failed login can result from a mistyped
-> password, and special privilege activity can be normal administrative
-> or Windows activity. Alerts are investigation starting points, not
-> confirmed attack findings.
+- Event collection is manual; continuous real-time monitoring is not implemented.
+- Alerts do not establish brute-force campaigns or malicious IP behavior.
+- The scope is the local computer; remote hosts are not queried.
+- Alert logic does not correlate Event IDs over time.
+- Full XML rendering can increase processing and output size for large scans.
+- The dashboard does not provide CSV or PDF export.
+- The MASM source file is not present in the currently inspected workspace.
 
-## ◈ Current Limitations
+## Future Development
 
--   **Manual scanning:** Events are collected when the user initiates a
-    scan; continuous real-time monitoring is not implemented.
--   **Basic alert rules:** Current alerts are count-based and do not
-    establish brute-force patterns or malicious IP activity.
--   **Local computer scope:** The application reads logs from the
-    computer on which it runs.
--   **Large output:** Rendering full XML for many matching events can
-    increase processing time.
+The following items are potential enhancements and are **not currently implemented**:
 
-### Future development
+- Real-time Windows Security Event monitoring
+- Repeated failed-login pattern analysis
+- Source IP and account-based correlation
+- Event ID and date-range filters
+- CSV and PDF report export
+- Improved alert scoring and correlation
+- Optional remote-computer scope
 
--   Real-time Windows Security Event monitoring.
--   Repeated failed-login pattern analysis.
--   IP-based suspicious activity investigation.
--   Event ID and date-range filters.
--   CSV and PDF report export.
--   Enhanced alert correlation.
+## Project Objectives
 
-## ◈ Project Purpose
+- Demonstrate native x86 Assembly integration with a desktop application.
+- Exercise Windows Event Log APIs for local security investigation.
+- Present structured XML event data in an interactive dashboard.
+- Separate low-level collection from Electron presentation logic.
+- Apply secure preload boundaries and controlled process execution.
+- Communicate security findings with clear count-based interpretation.
 
-This project demonstrates the integration of low-level and desktop
-application technologies:
+## Conclusion
 
--   x86 Assembly Language Programming.
--   Windows system API interaction.
--   Windows Security Event Log analysis.
--   Native executable integration with Electron.
--   Controlled communication between Electron processes.
--   XML parsing and event processing.
--   Interactive dashboard development and GSAP animation.
+Security Log Analyzer combines native Windows system programming with a modern Electron investigation interface. It demonstrates practical integration across MASM, Windows APIs, Node.js, and frontend technologies while keeping the scope transparent: event collection is user-initiated, alerts are count-based, and security conclusions remain dependent on analyst review.
 
-------------------------------------------------------------------------
+<div align="center">
 
-::: {align="center"}
+<img src="assets/section-divider.gif" alt="" width="100%">
+
 ### SECURITY LOG ANALYZER
 
-**Native Assembly. Windows Security. Desktop Investigation.**
+**Native Assembly · Windows Security · Desktop Investigation**
 
-Developed by **Shehriyar Shamsi**
+<sub>Version 1.0.0 · Windows Desktop Security Tool</sub>
 
-`<sub>`{=html}Version 1.0.0 · Windows Desktop Security
-Tool`</sub>`{=html}
-:::
+</div>
