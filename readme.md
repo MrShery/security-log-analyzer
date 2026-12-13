@@ -717,8 +717,3 @@ Security Log Analyzer combines native Windows system programming with a modern E
 
 Developed by **Shehriyar Shamsi**
 
-`<sub>`{=html}Version 1.0.0 · Windows Desktop Security
-Tool`</sub>`{=html}
-:::
-
--->
